@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="RaktimOS v2.0, the personal operating-system portfolio of Raktim Ranjan Kashyap."
+    />
+    <title>RaktimOS v2.0 | Raktim Ranjan Kashyap</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="boot-screen" id="boot-screen" aria-live="polite">
+      <div class="boot-card">
+        <div class="boot-logo">R</div>
+        <h1>RaktimOS v2.0</h1>
+        <div class="boot-lines" id="boot-lines"></div>
+        <div class="boot-progress"><span></span></div>
+      </div>
+    </div>
+
+    <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+    <div class="wallpaper" aria-hidden="true"></div>
+    <div class="animated-grid" aria-hidden="true"></div>
+
+    <main class="desktop" id="desktop" aria-label="RaktimOS v2.0 desktop">
+      <header class="topbar">
+        <button class="brand-chip" data-open="about" aria-label="Open profile">
+          <span class="brand-mark">R</span>
+          <span>RaktimOS v2.0</span>
+        </button>
+        <label class="search-box" for="global-search">
+          <span>Search</span>
+          <input id="global-search" type="search" placeholder="Search everything..." autocomplete="off" />
+        </label>
+        <div class="system-status">
+          <button class="status-button" id="launcher-button" type="button">Launcher</button>
+          <button class="status-button" id="notification-button" type="button">Alerts</button>
+          <span id="visitor-counter">Visitor 001</span>
+          <span id="clock">--:--</span>
+          <span class="status-dot" aria-label="Online"></span>
+        </div>
+      </header>
+
+      <section class="desktop-icons" id="desktop-icons" aria-label="Desktop applications">
+        <button class="desktop-icon" data-open="about" style="--x: 28px; --y: 86px"><span>🧑</span><small>About Me</small></button>
+        <button class="desktop-icon" data-open="education" style="--x: 28px; --y: 196px"><span>🎓</span><small>Education</small></button>
+        <button class="desktop-icon" data-open="spiritual" style="--x: 28px; --y: 306px"><span>📚</span><small>Spiritual Learning</small></button>
+        <button class="desktop-icon" data-open="vegan" style="--x: 28px; --y: 416px"><span>🌱</span><small>Vegan Lifestyle</small></button>
+        <button class="desktop-icon" data-open="kungfu" style="--x: 150px; --y: 86px"><span>🥋</span><small>Kung Fu</small></button>
+        <button class="desktop-icon" data-open="fitness" style="--x: 150px; --y: 196px"><span>💪</span><small>Fitness</small></button>
+        <button class="desktop-icon" data-open="art" style="--x: 150px; --y: 306px"><span>🎨</span><small>Art & Drawing</small></button>
+        <button class="desktop-icon" data-open="cooking" style="--x: 150px; --y: 416px"><span>🍳</span><small>Cooking</small></button>
+        <button class="desktop-icon" data-open="youtube" style="--x: 272px; --y: 86px"><span>🎥</span><small>Wisdom Channel</small></button>
+        <button class="desktop-icon" data-open="projects" style="--x: 272px; --y: 196px"><span>📁</span><small>Projects</small></button>
+        <button class="desktop-icon" data-open="certificates" style="--x: 272px; --y: 306px"><span>🏆</span><small>Certificates</small></button>
+        <button class="desktop-icon" data-open="contact" style="--x: 272px; --y: 416px"><span>📞</span><small>Contact</small></button>
+        <button class="desktop-icon" data-open="terminal" style="--x: 394px; --y: 86px"><span>⌨️</span><small>Terminal</small></button>
+        <button class="desktop-icon" data-open="settings" style="--x: 394px; --y: 196px"><span>⚙️</span><small>Settings</small></button>
+      </section>
+
+      <section class="window-layer" id="window-layer" aria-live="polite">
+        <article class="app-window profile-window" id="about" data-title="about.raktim" style="--left: 520px; --top: 100px; --width: 740px; --height: 570px">
+          <div class="window-bar">
+            <div class="traffic">
+              <button data-action="close" aria-label="Close"></button>
+              <button data-action="minimize" aria-label="Minimize"></button>
+              <button data-action="maximize" aria-label="Maximize"></button>
+            </div>
+            <p>about.raktim</p>
+          </div>
+          <div class="window-body profile-grid">
+            <div class="profile-main">
+              <p class="eyebrow">Personal Operating System</p>
+              <h1>Raktim Ranjan Kashyap</h1>
+              <p class="identity-line">IIT Madras BS Data Science Student • Student of Acharya Prashant • Vegan • Kung Fu Brown Belt • Creator of Wisdom for OCD & Anxiety</p>
+              <p class="typing-line" id="typing-line"></p>
+              <div class="summary-card">
+                <h2>Profile Summary</h2>
+                <p>Exploring Data Science, Programming, Advait Vedanta, Fitness, Martial Arts, Creative Arts, Cooking, and Meaningful Living with discipline and clarity.</p>
+              </div>
+              <p class="welcome">Welcome to RaktimOS — Explore my journey, projects, values and learning.</p>
+              <div class="quick-actions">
+                <button data-open="education">View Education</button>
+                <button data-open="spiritual">Spiritual Learning</button>
+                <button data-open="terminal">Open Terminal</button>
+              </div>
+            </div>
+            <aside class="profile-side">
+              <label class="photo-frame" for="profile-photo-input">
+                <img id="profile-photo-preview" alt="Raktim profile photo" hidden />
+                <span id="photo-placeholder">Profile Photo</span>
+              </label>
+              <input id="profile-photo-input" type="file" accept="image/*" />
+              <div class="mini-stats">
+                <span><strong>IITM</strong> BS Data Science</span>
+                <span><strong>Mode</strong> Foundation Level</span>
+                <span><strong>Focus</strong> Python, Statistics, Mathematics</span>
+              </div>
+            </aside>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window" id="education" data-title="education.app" hidden style="--left: 420px; --top: 118px; --width: 680px; --height: 460px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>education.app</p></div>
+          <div class="window-body split">
+            <div>
+              <p class="eyebrow">Learning Track</p>
+              <h2>IIT Madras BS Degree in Data Science and Applications</h2>
+              <p>Foundation Level student currently studying Python Programming, Statistics 2, and Mathematics 2.</p>
+            </div>
+            <div class="timeline">
+              <div><span>Now</span><strong>Data Science Foundations</strong></div>
+              <div><span>Next</span><strong>Artificial Intelligence and Machine Learning</strong></div>
+              <div><span>Future</span><strong>Game Development and applied projects</strong></div>
+            </div>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window calm-window" id="spiritual" data-title="spiritual.learning" hidden style="--left: 455px; --top: 96px; --width: 760px; --height: 610px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>Spiritual Learning</p></div>
+          <div class="window-body">
+            <p class="eyebrow">Student of Acharya Prashant</p>
+            <h2>Spiritual Learning</h2>
+            <p>Currently studying: Bhagavad Gita, Sant Sarita, Tao Te Ching, Ribhu Gita, Vedanta, Self Knowledge, and Practical Spirituality.</p>
+            <div class="card-grid">
+              <section><h3>Wisdom Library</h3><p>Gita, Vedanta, Tao Te Ching, Sant literature, and self-knowledge notes.</p></section>
+              <section><h3>Reading Tracker</h3><div class="progress"><span style="width: 68%"></span></div><p>Consistent study archive for clarity and practice.</p></section>
+              <section><h3>Favorite Teachings</h3><p>Awareness, responsibility, inner honesty, and freedom from conditioning.</p></section>
+              <section><h3>Notes Section</h3><textarea placeholder="Write future notes here..."></textarea></section>
+              <section class="wide-card"><h3>Quote of the Day</h3><blockquote>Clarity is not an escape from life; it is learning to meet life directly.</blockquote></section>
+            </div>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window" id="vegan" data-title="vegan.module" hidden style="--left: 470px; --top: 126px; --width: 680px; --height: 500px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>vegan.module</p></div>
+          <div class="window-body">
+            <h2>Vegan Lifestyle</h2>
+            <p>I follow a vegan lifestyle based on awareness, compassion and conscious living.</p>
+            <div class="card-grid compact">
+              <section><h3>Ethical Living</h3><p>Choosing life with responsibility.</p></section>
+              <section><h3>Compassion</h3><p>Daily choices guided by sensitivity.</p></section>
+              <section><h3>Environmental Responsibility</h3><p>Reducing harm through conscious living.</p></section>
+              <section><h3>Health Awareness</h3><p>Balanced food, learning, and care.</p></section>
+            </div>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window" id="kungfu" data-title="kungfu.archive" hidden style="--left: 455px; --top: 118px; --width: 690px; --height: 520px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>kungfu.archive</p></div>
+          <div class="window-body">
+            <h2>Brown Belt in Kung Fu</h2>
+            <div class="dashboard-grid">
+              <div><span>Discipline</span><strong>88%</strong><div class="progress"><span style="width: 88%"></span></div></div>
+              <div><span>Focus</span><strong>82%</strong><div class="progress"><span style="width: 82%"></span></div></div>
+              <div><span>Self Control</span><strong>85%</strong><div class="progress"><span style="width: 85%"></span></div></div>
+              <div><span>Conditioning</span><strong>78%</strong><div class="progress"><span style="width: 78%"></span></div></div>
+              <div><span>Consistency</span><strong>90%</strong><div class="progress"><span style="width: 90%"></span></div></div>
+            </div>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window" id="fitness" data-title="fitness.dashboard" hidden style="--left: 480px; --top: 110px; --width: 700px; --height: 530px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>fitness.dashboard</p></div>
+          <div class="window-body">
+            <h2>Gym Enthusiast</h2>
+            <div class="metric-row">
+              <div><strong>Strength</strong><span>Building</span></div>
+              <div><strong>Health</strong><span>Priority</span></div>
+              <div><strong>Consistency</strong><span>Daily</span></div>
+              <div><strong>Discipline</strong><span>Core</span></div>
+              <div><strong>Personal Growth</strong><span>Active</span></div>
+            </div>
+            <div class="fitness-chart"><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window" id="art" data-title="creative.workspace" hidden style="--left: 485px; --top: 128px; --width: 670px; --height: 500px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>creative.workspace</p></div>
+          <div class="window-body">
+            <h2>Art & Drawing</h2>
+            <div class="card-grid compact">
+              <section><h3>Gallery</h3><p>Future completed artwork area.</p></section>
+              <section><h3>Sketchbook</h3><p>Practice, studies, and visual ideas.</p></section>
+              <section class="wide-card"><h3>Future Artwork Area</h3><p>Uploads and curated creative work can be added here.</p></section>
+            </div>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window" id="cooking" data-title="cooking.journey" hidden style="--left: 470px; --top: 126px; --width: 670px; --height: 500px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>cooking.journey</p></div>
+          <div class="window-body">
+            <h2>Cooking Journey</h2>
+            <div class="card-grid compact">
+              <section><h3>Recipes</h3><p>Favorite preparations and experiments.</p></section>
+              <section><h3>Nutrition</h3><p>Learning balanced vegan meals.</p></section>
+              <section class="wide-card"><h3>Future Recipe Collection</h3><p>A personal collection for food, health, and creativity.</p></section>
+            </div>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window" id="youtube" data-title="youtube.studio" hidden style="--left: 430px; --top: 96px; --width: 770px; --height: 610px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>Wisdom for OCD & Anxiety</p></div>
+          <div class="window-body">
+            <h2>Wisdom for OCD & Anxiety</h2>
+            <p>Helping people understand and move beyond OCD, Anxiety and related psychological struggles through awareness, understanding and self-observation.</p>
+            <div class="studio-grid">
+              <section><h3>Channel Overview</h3><p>Awareness-based psychological clarity.</p></section>
+              <section><h3>Featured Videos</h3><p>Future featured uploads.</p></section>
+              <section><h3>Video Gallery</h3><div class="video-placeholders"><span></span><span></span><span></span></div></section>
+              <section><h3>Future Upload Section</h3><p>Ideas, drafts, and planned video topics.</p></section>
+            </div>
+            <a class="subscribe-button" href="#" aria-label="Update this YouTube link later">Subscribe</a>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window" id="projects" data-title="projects.folder" hidden style="--left: 455px; --top: 130px; --width: 680px; --height: 500px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>projects.folder</p></div>
+          <div class="window-body">
+            <p class="eyebrow">Featured Build</p>
+            <h2>RaktimOS v2.0</h2>
+            <p>A premium futuristic personal operating system portfolio with movable desktop icons, application windows, terminal commands, and settings.</p>
+            <div class="folder-grid">
+              <button>Programming Projects</button><button>Data Science Projects</button><button>AI Projects</button><button>Future Game Dev</button>
+            </div>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window" id="certificates" data-title="certificate.manager" hidden style="--left: 490px; --top: 132px; --width: 670px; --height: 500px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>certificate.manager</p></div>
+          <div class="window-body">
+            <h2>Certificate Manager</h2>
+            <p>Placeholders for easy future certificate uploads.</p>
+            <div class="certificate-grid">
+              <div>Upload Certificate</div><div>Course Certificate</div><div>Achievement</div><div>Future Badge</div>
+            </div>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window" id="contact" data-title="contact.center" hidden style="--left: 475px; --top: 120px; --width: 700px; --height: 520px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>contact.center</p></div>
+          <div class="window-body">
+            <h2>Contact Center</h2>
+            <p>All links are placeholders and easy to update later inside the HTML.</p>
+            <div class="contact-grid">
+              <a href="#">Instagram</a><a href="#">X</a><a href="#">LinkedIn</a><a href="#">GitHub</a>
+              <a href="#">YouTube</a><a href="mailto:youremail@example.com">Email</a><a href="#">Resume</a><a href="#">Profile Photo</a>
+            </div>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window terminal-window" id="terminal" data-title="terminal" hidden style="--left: 420px; --top: 130px; --width: 760px; --height: 520px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>terminal</p></div>
+          <div class="window-body terminal">
+            <div id="terminal-output">
+              <p><span>raktim@os</span>:~$ help</p>
+              <p>Commands: help, about, education, spiritual, vegan, kungfu, fitness, cooking, youtube, projects, contact, whoami, clear</p>
+            </div>
+            <form id="terminal-form">
+              <label for="terminal-input">raktim@os:~$</label>
+              <input id="terminal-input" autocomplete="off" spellcheck="false" />
+            </form>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+
+        <article class="app-window" id="settings" data-title="settings.panel" hidden style="--left: 470px; --top: 110px; --width: 700px; --height: 560px">
+          <div class="window-bar"><div class="traffic"><button data-action="close"></button><button data-action="minimize"></button><button data-action="maximize"></button></div><p>settings.panel</p></div>
+          <div class="window-body settings-grid">
+            <h2>Settings</h2>
+            <button id="theme-toggle">Dark Mode / Light Mode</button>
+            <button data-theme="cyan">Blue Cyan Theme</button>
+            <button data-theme="royal">Royal Blue Theme</button>
+            <button data-theme="green">Blue Green Theme</button>
+            <label class="file-button">Wallpaper Changer<input id="wallpaper-input" type="file" accept="image/*" /></label>
+            <label><input id="animation-toggle" type="checkbox" checked /> Animation Toggle</label>
+            <label><input id="sound-toggle" type="checkbox" /> Sound Toggle</label>
+            <p>Keyboard Shortcuts: Ctrl + K search, Esc close menus, Alt + T terminal.</p>
+          </div>
+          <span class="resize-handle" aria-hidden="true"></span>
+        </article>
+      </section>
+
+      <aside class="start-menu" id="start-menu" hidden>
+        <div class="start-header"><span class="brand-mark">R</span><strong>RaktimOS</strong></div>
+        <button data-open="about">Profile</button>
+        <button data-open="education">Education</button>
+        <button data-open="projects">Projects</button>
+        <button data-open="spiritual">Spiritual Learning</button>
+        <button data-open="fitness">Fitness</button>
+        <button data-open="kungfu">Kung Fu</button>
+        <button data-open="youtube">YouTube Channel</button>
+        <button data-open="contact">Contact</button>
+        <button data-open="settings">Settings</button>
+        <button id="shutdown-button">Shutdown</button>
+      </aside>
+
+      <aside class="notification-center" id="notification-center" hidden>
+        <h2>Notification Center</h2>
+        <p>System Ready. Welcome Raktim.</p>
+        <p>RaktimOS v2.0 desktop modules loaded.</p>
+      </aside>
+
+      <div class="search-results" id="search-results" hidden></div>
+
+      <nav class="dock" aria-label="RaktimOS taskbar">
+        <button class="start-button" id="start-button" type="button"><span>⊞</span><small>Start</small></button>
+        <button data-open="about"><span>🧑</span><small>About</small></button>
+        <button data-open="education"><span>🎓</span><small>Education</small></button>
+        <button data-open="spiritual"><span>📚</span><small>Spiritual</small></button>
+        <button data-open="projects"><span>📁</span><small>Projects</small></button>
+        <button data-open="terminal"><span>⌨️</span><small>Terminal</small></button>
+        <button data-open="settings"><span>⚙️</span><small>Settings</small></button>
+      </nav>
+    </main>
+
+    <menu class="context-menu" id="context-menu" hidden>
+      <button data-open="about">Open Profile</button>
+      <button data-open="settings">Desktop Settings</button>
+      <button id="arrange-icons">Arrange Icons</button>
+    </menu>
+
+    <section class="crop-modal" id="crop-modal" hidden aria-label="Crop profile photo">
+      <div class="crop-panel">
+        <div class="window-bar"><div class="traffic"><button data-action="close-crop"></button><button></button><button></button></div><p>photo.crop</p></div>
+        <div class="crop-body">
+          <canvas id="crop-canvas" width="360" height="360"></canvas>
+          <div class="crop-controls">
+            <label>Zoom <input id="crop-zoom" type="range" min="1" max="3" step="0.01" value="1" /></label>
+            <label>Left / Right <input id="crop-x" type="range" min="-120" max="120" step="1" value="0" /></label>
+            <label>Up / Down <input id="crop-y" type="range" min="-120" max="120" step="1" value="0" /></label>
+            <div class="crop-actions">
+              <button id="crop-cancel" type="button">Cancel</button>
+              <button id="crop-apply" type="button">Apply Photo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
